@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Everything sits inside the 66dp adaptive-icon safe zone (21..87). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- sun, peeking out behind the cloud -->
+    <path android:fillColor="#F7B733" android:pathData="M53,40a12,12 0 1,0 24,0a12,12 0 1,0 -24,0z" />
+    <!-- cloud: two bumps on a pill-shaped base. Separate paths: in one path, shapes wound in
+         opposite directions cancel where they overlap (nonZero fill) and leave holes. -->
+    <path android:fillColor="#F4F7FB" android:pathData="M35,54a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z" />
+    <path android:fillColor="#F4F7FB" android:pathData="M45,49a13,13 0 1,0 26,0a13,13 0 1,0 -26,0z" />
+    <path android:fillColor="#F4F7FB" android:pathData="M40,52h34a7.5,7.5 0 0,1 0,15h-34a7.5,7.5 0 0,1 0,-15z" />
+    <!-- rain drop -->
+    <path android:fillColor="#4FA3F7" android:pathData="M56,70C56,70 51,76.5 51,79.5a5,5 0 0,0 10,0C61,76.5 56,70 56,70z" />
+</vector>

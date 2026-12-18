@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="choose_location">Scegli una località</string>
+    <string name="locating">Localizzazione…</string>
+    <string name="current_location">Posizione attuale</string>
+    <string name="places">Luoghi</string>
+    <string name="locate">Localizza</string>
+    <string name="load_error">Impossibile caricare le previsioni. Controlla la connessione.</string>
+    <string name="retry">Riprova</string>
+    <string name="next_2_hours">Prossime 2 ore</string>
+    <string name="next_24_hours">Prossime 24 ore</string>
+    <string name="this_week">Questa settimana</string>
+    <string name="data_credit">Dati meteo: Open-Meteo.com</string>
+    <string name="extras">UV %1$d  ·  Punto di rugiada %2$d°  ·  %3$d hPa  ·  Visibilità %4$s km  ·  Nuvole %5$d%%</string>
+    <string name="feels_wind_humidity">Percepita %1$d°  ·  Vento %2$d km/h  ·  Umidità %3$d%%</string>
+    <string name="now">Ora</string>
+    <string name="today">Oggi</string>
+    <string name="sunrise_sunset">Alba %1$s  ·  Tramonto %2$s</string>
+    <string name="add_place">Aggiungi un luogo</string>
+    <string name="close">Chiudi</string>
+    <string name="no_places">Nessun luogo salvato.</string>
+    <string name="find_place">Cerca un luogo</string>
+    <string name="city_name">Nome della città</string>
+    <string name="remove">Rimuovi</string>
+    <string name="rain_alerts">Avvisami prima che piova</string>
+    <string name="rain_channel">Pioggia imminente</string>
+
+    <string name="sky_clear">Sereno</string>
+    <string name="sky_partly">Poco nuvoloso</string>
+    <string name="sky_cloudy">Nuvoloso</string>
+    <string name="sky_fog">Nebbia</string>
+    <string name="sky_drizzle">Pioggerella</string>
+    <string name="sky_rain">Pioggia</string>
+    <string name="sky_snow">Neve</string>
+    <string name="sky_storm">Temporale</string>
+
+    <string name="metric_temp">Temp</string>
+    <string name="metric_feels">Percepita</string>
+    <string name="metric_rain">Pioggia</string>
+    <string name="metric_wind">Vento km/h</string>
+    <string name="metric_humidity">Umidità</string>
+    <string name="metric_uv">UV</string>
+
+    <string name="intensity_light">deboli</string>
+    <string name="intensity_moderate">moderate</string>
+    <string name="intensity_heavy">forti</string>
+    <string name="precip_none">Nessuna precipitazione nelle prossime 2 ore.</string>
+    <string name="precip_all">Precipitazioni %1$s nelle prossime 2 ore.</string>
+    <string name="precip_stopping">Precipitazioni %1$s, terminano tra %2$d min.</string>
+    <string name="precip_starting">Precipitazioni %1$s in arrivo tra %2$d min.</string>
+
+    <string name="day_mostly">Prevalentemente %1$s.</string>
+    <string name="day_rain_peak">Probabilità massima di precipitazioni %1$d%% verso le %2$s.</string>
+    <string name="day_rain_unlikely">Precipitazioni improbabili.</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Oh My Cloud!</string>
+    <string name="choose_location">Choose a location</string>
+    <string name="locating">Locating…</string>
+    <string name="current_location">Current location</string>
+    <string name="places">Places</string>
+    <string name="locate">Locate</string>
+    <string name="load_error">Couldn\'t load the forecast. Check your connection.</string>
+    <string name="retry">Retry</string>
+    <string name="next_2_hours">Next 2 hours</string>
+    <string name="next_24_hours">Next 24 hours</string>
+    <string name="this_week">This week</string>
+    <string name="data_credit">Forecast data: Open-Meteo.com</string>
+    <string name="extras">UV %1$d  ·  Dew point %2$d°  ·  %3$d hPa  ·  Visibility %4$s km  ·  Clouds %5$d%%</string>
+    <string name="feels_wind_humidity">Feels %1$d°  ·  Wind %2$d km/h  ·  Humidity %3$d%%</string>
+    <string name="now">Now</string>
+    <string name="today">Today</string>
+    <string name="sunrise_sunset">Sunrise %1$s  ·  Sunset %2$s</string>
+    <string name="add_place">Add a place</string>
+    <string name="close">Close</string>
+    <string name="no_places">No saved places yet.</string>
+    <string name="find_place">Find a place</string>
+    <string name="city_name">City name</string>
+    <string name="remove">Remove</string>
+    <string name="rain_alerts">Notify me before it rains</string>
+    <string name="rain_channel">Imminent rain</string>
+
+    <string name="sky_clear">Clear</string>
+    <string name="sky_partly">Partly cloudy</string>
+    <string name="sky_cloudy">Cloudy</string>
+    <string name="sky_fog">Fog</string>
+    <string name="sky_drizzle">Drizzle</string>
+    <string name="sky_rain">Rain</string>
+    <string name="sky_snow">Snow</string>
+    <string name="sky_storm">Thunderstorm</string>
+
+    <string name="metric_temp">Temp</string>
+    <string name="metric_feels">Feels like</string>
+    <string name="metric_rain">Rain</string>
+    <string name="metric_wind">Wind km/h</string>
+    <string name="metric_humidity">Humidity</string>
+    <string name="metric_uv">UV</string>
+
+    <string name="intensity_light">Light</string>
+    <string name="intensity_moderate">Moderate</string>
+    <string name="intensity_heavy">Heavy</string>
+    <string name="precip_none">No precipitation for the next 2 hours.</string>
+    <string name="precip_all">%1$s precipitation for the next 2 hours.</string>
+    <string name="precip_stopping">%1$s precipitation stopping in %2$d min.</string>
+    <string name="precip_starting">%1$s precipitation starting in %2$d min.</string>
+
+    <string name="day_mostly">Mostly %1$s.</string>
+    <string name="day_rain_peak">Highest chance of precipitation %1$d%% around %2$s.</string>
+    <string name="day_rain_unlikely">Precipitation unlikely.</string>
+</resources>

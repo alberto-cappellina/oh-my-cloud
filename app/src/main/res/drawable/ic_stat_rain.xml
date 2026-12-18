@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- status bar icon: white silhouette of the launcher cloud and drop -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="108" android:viewportHeight="108" android:tint="#FFFFFF">
+    <group android:translateX="-3" android:translateY="-6" android:scaleX="1.2" android:scaleY="1.2" android:pivotX="54" android:pivotY="54">
+        <path android:fillColor="#FFFFFF" android:pathData="M35,54a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M45,49a13,13 0 1,0 26,0a13,13 0 1,0 -26,0z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M40,52h34a7.5,7.5 0 0,1 0,15h-34a7.5,7.5 0 0,1 0,-15z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M56,70C56,70 51,76.5 51,79.5a5,5 0 0,0 10,0C61,76.5 56,70 56,70z" />
+    </group>
+</vector>
