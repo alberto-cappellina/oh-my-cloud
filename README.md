@@ -34,3 +34,7 @@ keyPassword=...
 ## Data
 
 Forecasts and geocoding by [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). No API key needed.
+
+## License
+
+[MIT](LICENSE)
