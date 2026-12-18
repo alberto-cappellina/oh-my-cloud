@@ -15,6 +15,11 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
+        // weather API key from .env (gitignored); only key-safe characters, so it can't break the generated code
+        val env = rootProject.file(".env").takeIf { it.exists() }?.readLines().orEmpty()
+            .filter { "=" in it && !it.trimStart().startsWith("#") }
+            .associate { it.substringBefore("=").trim() to it.substringAfter("=").trim().trim('"') }
+        buildConfigField("String", "PIRATE_WEATHER_KEY", "\"${env["PIRATE_WEATHER_KEY"].orEmpty().filter { it.isLetterOrDigit() || it in "-_" }}\"")
     }
     // release key lives outside the repo; keystore.properties (gitignored) points to it
     val keys = Properties().apply {
@@ -38,7 +43,7 @@ android {
             signingConfig = signingConfigs.getByName("release")
         }
     }
-    buildFeatures { compose = true }
+    buildFeatures { compose = true; buildConfig = true }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -54,4 +59,5 @@ dependencies {
     implementation("androidx.window:window:1.5.0")
     implementation("androidx.work:work-runtime:2.12.0")
     testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20240303") // android.jar only has stubs of org.json
 }

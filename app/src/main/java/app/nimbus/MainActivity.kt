@@ -195,7 +195,7 @@ fun App(fold: FoldingFeature?) {
         if (f != null) {
             item { Card(stringResource(R.string.next_24_hours)) { MetricChips(metric) { metric = it }; Timeline(f.hours, metric) } }
             item { Card(stringResource(R.string.this_week)) { Week(f.days, f.allHours, metric) { metric = it } } }
-            item { Text(stringResource(R.string.data_credit), color = Muted, fontSize = 11.sp) }
+            item { Text(stringResource(R.string.data_credit, f.source), color = Muted, fontSize = 11.sp) }
         }
     }
 

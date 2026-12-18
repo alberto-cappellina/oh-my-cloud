@@ -10,7 +10,7 @@
     <string name="next_2_hours">Prossime 2 ore</string>
     <string name="next_24_hours">Prossime 24 ore</string>
     <string name="this_week">Questa settimana</string>
-    <string name="data_credit">Dati meteo: Open-Meteo.com</string>
+    <string name="data_credit">Dati meteo: %1$s</string>
     <string name="extras">UV %1$d  ·  Punto di rugiada %2$d°  ·  %3$d hPa  ·  Visibilità %4$s km  ·  Nuvole %5$d%%</string>
     <string name="feels_wind_humidity">Percepita %1$d°  ·  Vento %2$d km/h  ·  Umidità %3$d%%</string>
     <string name="now">Ora</string>

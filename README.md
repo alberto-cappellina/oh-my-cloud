@@ -40,9 +40,26 @@ keyAlias=...
 keyPassword=...
 ```
 
-## Data
+## Weather data
 
-Forecasts and geocoding by [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). No API key needed.
+The app works out of the box with [Open-Meteo](https://open-meteo.com/) (CC BY 4.0), no key needed.
+City search always uses Open-Meteo.
+
+Optionally, forecasts can come from [Pirate Weather](https://pirateweather.net/), with minute-by-minute
+precipitation for the next hour. It needs your own free API key:
+
+1. Sign up at [pirateweather.net](https://pirateweather.net/), log in and subscribe to the **Forecast API**
+   (the free plan is enough for personal use). A new key can take up to 20 minutes to start working.
+2. Copy `.env.example` to `.env` in the project root and paste your key:
+   ```properties
+   PIRATE_WEATHER_KEY=your-key-here
+   ```
+3. Build again (`./gradlew installDebug`). The screen footer shows which source is in use.
+
+If the key is missing, invalid or out of quota, the app falls back to Open-Meteo.
+
+> **Keep the key private.** `.env` is gitignored, but the key is compiled into the APK and can be
+> extracted from it: build the app for yourself and don't share an APK that contains your key.
 
 ## License
 

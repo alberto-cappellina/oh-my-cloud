@@ -20,6 +20,7 @@ data class Forecast(
     val hours: List<Hour>, // next 24 hours, starting with the current one
     val allHours: List<Hour>, // every hour of the 7 days, from midnight today
     val days: List<Day>,
+    val source: String = "Open-Meteo.com", // shown in the data credit
 )
 
 /** Turns a string resource id and its format args into text; Resources::getString in the app, a fake in tests. */
@@ -66,7 +67,12 @@ fun precipSummary(p: List<Double>, fmt: Fmt, threshold: Double = 0.02): String {
 
 private fun get(url: String) = JSONObject(URL(url).readText())
 
-fun fetchForecast(place: Place): Forecast {
+/** Pirate Weather when a key was built in (see README); Open-Meteo without a key, or if Pirate Weather fails. */
+fun fetchForecast(place: Place): Forecast = BuildConfig.PIRATE_WEATHER_KEY.takeIf { it.isNotEmpty() }
+    ?.let { key -> runCatching { fetchPirate(place, key) }.getOrNull() } // quota used up or outage: still show a forecast
+    ?: fetchOpenMeteo(place)
+
+fun fetchOpenMeteo(place: Place): Forecast {
     val j = get(
         "https://api.open-meteo.com/v1/forecast?latitude=${place.lat}&longitude=${place.lon}" +
             "&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,relative_humidity_2m" +

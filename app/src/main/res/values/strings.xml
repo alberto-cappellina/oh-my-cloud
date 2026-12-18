@@ -11,7 +11,7 @@
     <string name="next_2_hours">Next 2 hours</string>
     <string name="next_24_hours">Next 24 hours</string>
     <string name="this_week">This week</string>
-    <string name="data_credit">Forecast data: Open-Meteo.com</string>
+    <string name="data_credit">Forecast data: %1$s</string>
     <string name="extras">UV %1$d  ·  Dew point %2$d°  ·  %3$d hPa  ·  Visibility %4$s km  ·  Clouds %5$d%%</string>
     <string name="feels_wind_humidity">Feels %1$d°  ·  Wind %2$d km/h  ·  Humidity %3$d%%</string>
     <string name="now">Now</string>
