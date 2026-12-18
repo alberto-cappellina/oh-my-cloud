@@ -1,6 +1,15 @@
-# Oh My Cloud!
+<p align="center"><img src="docs/logo.svg" width="128" alt="Oh My Cloud! logo"></p>
 
-A minimal, hyperlocal weather app for Android, built with Kotlin and Jetpack Compose.
+<h1 align="center">Oh My Cloud!</h1>
+
+<p align="center">A minimal, hyperlocal weather app for Android, built with Kotlin and Jetpack Compose.</p>
+
+<p align="center">
+  <img src="docs/1-now.png" width="200" alt="Current conditions and next 2 hours">
+  <img src="docs/2-week.png" width="200" alt="Week forecast with day detail">
+  <img src="docs/3-places.png" width="200" alt="Saved places">
+  <img src="docs/4-night.png" width="200" alt="Night view">
+</p>
 
 ## Features
 
